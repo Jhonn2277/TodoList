@@ -1,0 +1,189 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #131314;
+    
+
+}
+.contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    margin-top: 10%;
+    
+    
+}
+.lista-de-tareas{
+    background: #FFFF;
+    max-width: 470px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 15px;
+}
+.agg-tareas{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+    
+}
+.stats{
+    margin-left: 12%;
+}
+
+#Input{
+    width: 60%;
+    padding: 8px;
+    font-size: 18px;
+    border: 2px solid #131314;
+    border-radius: 5px;
+}
+#Btn{
+    padding: 8px;
+    background: #ffee00;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 2px solid #131314;
+    transition: transform 0.3s ease;
+    color: #131314;
+    
+}
+#Btn:active{
+transform: scale(0.90);
+
+
+}
+ul{
+    padding: 6px;
+    background: #FFFF;
+    color: #131314;
+    border-radius: 5px;
+    list-style: none;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    width: 60%;
+    margin-bottom: 20px;
+    margin-left: 40px;
+
+
+}
+.stats{
+    font-family: roboto;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+li{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+    font-family: roboto;
+    font-weight: 800;
+    width: 80%;
+    
+}
+#Lista{
+    display: flex;
+    flex-direction: column;
+
+}
+
+#Lista li input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    accent-color: #ffee00;
+    
+    
+}
+#Lista li button{
+    width: 23px;
+    height: 23px;
+    border-radius: 2px;
+    background: #FFFF;
+    color: #131314;
+    border: 1px solid #131314;
+    padding: 4px;
+    transition: transform 0.2s ease;
+    
+
+}
+#Lista li button:hover{
+    background: #ffee00;
+    transform: scale(0.85);
+}
+span{
+    display: flex;
+    align-items: center;
+}
+.completada{
+    text-decoration: line-through;
+}
+#clearcompleted{
+    color: #131314;
+    margin-right: 8%;
+    font-size: 16px;
+    padding: 8px;
+    border: 2px solid #131314;
+    background: #ffee00;
+    border-radius: 5px;
+    transition: transform 0.2s ease;
+}
+#clearcompleted:active{
+transform: scale(0.85);
+}
+
+h1{
+    
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    font-family: roboto;
+
+}
+@media(min-width: 360px) and (max-width: 475px){
+    h1{
+        font-size: 35px;
+    }
+    #Input, #Btn{
+        font-size: 30px;
+    }
+    #Input::placeholder{
+        font-size: 21px;
+    }
+    #taskCount{
+        font-size: 30px;
+    }
+    #clearcompleted{
+        font-size: 25px;
+        
+    }
+    span{
+        font-size: 30px;
+    }
+    #Lista li input[type="checkbox"]{
+    width: 30px;
+    height: 30px;
+}
+li{
+    width: 100%;
+    margin-top: 20px;
+}
+#Lista li button{
+    min-width: 30px;
+    min-height: 30px;
+    font-size: 15px;
+}
+.stats{
+    margin-top: 80%;
+}
+}
